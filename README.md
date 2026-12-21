@@ -11,12 +11,12 @@ Both work in **Google Chrome** and **Microsoft Edge**. You can install one or bo
 
 ## Download
 
-Go to the [latest release](https://github.com/Hark1ie/dark-mode-extensions/releases/latest) and download the zip for the extension you want:
+Click the extension you want. The zip downloads straight away:
 
-- `PDF-Dark-Mode-v3.4.0.zip`
-- `Site-Dark-Mode-v2.1.4.zip`
+- [PDF Dark Mode v3.4.0](https://github.com/Hark1ie/dark-mode-extensions/raw/main/downloads/PDF-Dark-Mode-v3.4.0.zip)
+- [Site Dark Mode v2.1.4](https://github.com/Hark1ie/dark-mode-extensions/raw/main/downloads/Site-Dark-Mode-v2.1.4.zip)
 
-Then unzip it somewhere you won't delete it, for example your Documents folder. The browser loads the extension from that folder, so keep it there.
+Unzip it somewhere you won't delete it, for example your Documents folder. The browser loads the extension from that folder, so keep it there.
 
 ## Install
 
