@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/32.png" width="22" height="22" alt="">
+    <h1>Site Dark Mode</h1>
+    <span id="version" class="version"></span>
+  </header>
+
+  <main>
+    <label class="card primary" for="enabled">
+      <span class="text">
+        <span class="title">Dark mode</span>
+        <span class="sub" id="enabledSub">On for all sites</span>
+      </span>
+      <input type="checkbox" id="enabled" class="switch">
+    </label>
+
+    <label class="card site" id="siteCard" for="site">
+      <img id="favicon" class="favicon" alt="" hidden>
+      <span id="faviconFallback" class="favicon fallback" aria-hidden="true"></span>
+      <span class="text">
+        <span class="title" id="host">This site</span>
+        <span class="sub" id="siteSub"></span>
+      </span>
+      <input type="checkbox" id="site" class="switch">
+    </label>
+    <div id="nativeNote" class="note" hidden>
+      This site already has a dark design, so it's left as it is.
+      <button id="force" class="link">Darken anyway</button>
+    </div>
+
+    <section class="list-wrap">
+      <div class="list-head">
+        <span>Turned off on</span>
+        <span id="count" class="count"></span>
+      </div>
+      <ul id="list" class="list"></ul>
+      <p id="empty" class="empty">Every site is dark. Switch a site off above to keep it light.</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>This site <kbd id="shortcut">Alt+Shift+W</kbd></span>
+    <button id="shortcuts" class="link">Change</button>
+  </footer>
+  <script src="popup.js"></script>
+</body>
+</html>

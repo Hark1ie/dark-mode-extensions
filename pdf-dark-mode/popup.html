@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/32.png" width="22" height="22" alt="">
+    <h1>PDF Dark Mode</h1>
+    <span id="version" class="version"></span>
+  </header>
+
+  <main>
+    <section id="fileCard" class="card setup" hidden>
+      <span class="text">
+        <span class="title">Allow PDFs on this computer</span>
+        <span class="sub">Needed for PDFs opened from Downloads or File Explorer.</span>
+      </span>
+      <button id="fileAllow" class="btn">Allow</button>
+    </section>
+
+    <label class="card primary" for="enabled">
+      <span class="text">
+        <span class="title">Dark mode</span>
+        <span class="sub" id="enabledSub">On for all PDFs</span>
+      </span>
+      <input type="checkbox" id="enabled" class="switch">
+    </label>
+
+    <section id="pdfCard" class="card" hidden>
+      <label class="row" for="pdf">
+        <span class="text">
+          <span class="title">This PDF</span>
+          <span class="sub" id="pdfSub"></span>
+        </span>
+        <input type="checkbox" id="pdf" class="switch">
+      </label>
+    </section>
+
+    <section id="note" class="note" hidden>
+      <span id="noteText"></span>
+      <button id="noteAction" class="link" hidden></button>
+    </section>
+  </main>
+
+  <footer>
+    <span>Toggle all PDFs <kbd id="shortcut">Alt+Shift+D</kbd></span>
+    <button id="shortcuts" class="link">Change</button>
+  </footer>
+  <script src="popup.js"></script>
+</body>
+</html>

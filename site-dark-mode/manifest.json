@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "Site Dark Mode",
+  "version": "2.1.4",
+  "description": "Dark mode for every website, with a switch to keep any site light. Rewrites each site\u2019s own colours, so images, videos and logos stay true.",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "permissions": [
+    "storage",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Site Dark Mode",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "toggle-site": {
+      "suggested_key": {
+        "default": "Alt+Shift+W"
+      },
+      "description": "Turn dark mode on or off for this site"
+    }
+  },
+  "minimum_chrome_version": "122"
+}

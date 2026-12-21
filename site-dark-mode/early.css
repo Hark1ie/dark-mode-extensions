@@ -1,0 +1,12 @@
+/* Site Dark Mode — applied by the browser itself as the page starts loading (before any
+   script runs), so a chosen site never flashes white. Switched off by attributes the
+   content script sets: data-sdm-off (site off / already dark), data-sdm-ready (the full
+   dark theme is in place, so the temporary body colours are no longer needed). */
+html:not([data-sdm-off]) {
+  background-color: #171a1c !important;
+  color-scheme: dark !important;
+}
+html:not([data-sdm-off]):not([data-sdm-ready]) body {
+  background-color: #171a1c !important;
+  color: #e3e7ea !important;
+}
